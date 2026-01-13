@@ -1,0 +1,18 @@
+name: Minion
+version: 1.3.0
+api: 5.0.0
+main: CLADevs\Minion\Loader
+author: CLADevs & xS91D
+
+commands:
+  minion:
+    permission: "minion.commands"
+    description: "Minion"
+
+permissions:
+  minion.commands:
+    description: "/minion command permission"
+    default: true
+  minion.open.others:
+    description: "Open other people minions"
+    default: op

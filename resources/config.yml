@@ -1,0 +1,67 @@
+---
+#What worlds can minions not spawn in?
+worlds: ["nether-1","ender-1","PVE"]
+
+#The default size is 0.8 beacuse the pickaxe gonna stick out
+size: 0.8
+
+blocks:
+  #預設為true
+  normal: true
+  #只會破壞以下方塊
+  list: ["cobblestone","coal_ore","copper_ore","diamond_ore","emerald_ore","gold_ore","iron_ore","lapis_lazuli_ore","redstone_ore","amethyst"]
+
+#等級
+level:
+  #自動治煉
+  auto-smelt: 1
+  #自動回收
+  auto-sell: 3
+  #等級上限
+  max: 5
+
+#升級額外提示
+level-message:
+  1: ""
+  2: ""
+  3: "§l§e- 你的礦工已開啟[自動回收功能]"
+  4: "§l§e- 你的礦工可以破壞格數+1(目前共可破壞 2格)"
+  4: "§l§e- 你的礦工可以破壞格數+1(目前共可破壞 3格)"
+
+#挖掘時間: 20為1秒
+time:
+  1: 40
+  2: 40
+  3: 40
+  4: 80
+  5: 80
+
+#升級所需
+cost:
+  1: 5000
+  2: 15000
+  3: 30000
+  4: 50000
+  5: 9999999
+
+#破壞格數
+range:
+  1: 1
+  2: 1
+  3: 1
+  4: 2
+  5: 3
+
+#自動回收
+sell:
+  cobblestone: 1
+  coal_ore: 20
+  copper_ore: 100
+  diamond_ore: 200
+  emerald_ore: 300
+  gold_ore: 150
+  iron_ore: 100
+  lapis_lazuli_ore: 20
+  redstone_ore: 5
+  amethyst: 100
+...
